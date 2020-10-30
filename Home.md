@@ -15,6 +15,7 @@
 * [Example 2 with bnodes](https://tinyurl.com/y4ycv2vn)
 * [Example with node shapes](https://tinyurl.com/y6qyqo5g)
 * [Cardinality constraints](http://goo.gl/eDwxsU)
+* [Constraints on datatypes](https://tinyurl.com/y42ec72v)
 
 ## SHACL-SPARQL
 
