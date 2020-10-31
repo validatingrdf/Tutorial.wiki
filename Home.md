@@ -19,6 +19,9 @@
 
 ## SHACL-SPARQL
 
+* [SPARQL constraints. Example where given name + ' ' + last name = name](https://tinyurl.com/y6p7zyon)
+* [SPARQL based constraint components. Example of list with fixed length](https://tinyurl.com/y3l5ksah)
+
 ### SHACL Advanced features
 
 
